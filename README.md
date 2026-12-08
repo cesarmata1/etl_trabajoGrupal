@@ -41,6 +41,8 @@ Si alguna web no funciona, el 01 lo intenta 3 veces y, si sigue fallando, usa el
 
 Si se ejecuta otra vez, las tablas se sobrescriben y no se duplican filas. La única que va acumulando es calidad_metricas, que guarda las métricas de cada ejecución con su fecha.
 
+El Excel de estaciones no lo lee Spark, así que el 01 instala openpyxl al principio (%pip install openpyxl) y lo lee con pandas, con todo como texto para no perder los ceros de los códigos.
+
 ## Parámetros
 
 Están en el notebook 00_config:
@@ -75,7 +77,8 @@ etl_trabajoGrupal/
 │   ├── 02_Perfilado.ipynb               perfilado de las tablas bronze
 │   ├── 03_Transformación_Silver.ipynb   limpieza, cuarentena y tablas silver
 │   └── 04_metricas_calidad.ipynb        métricas de calidad antes y después
-├── docs/                                memoria
+├── docs/
+│   └── t1_memoria.pdf                   memoria del trabajo
 ├── muestras/                            copia de los ficheros por si falla la descarga
 └── prueba_inicial_IA/
     └── pruebaFuenteIA.ipynb             primera prueba de las fuentes
