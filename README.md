@@ -8,11 +8,13 @@ En el Trabajo 1 hicimos las capas bronze y silver. En el Trabajo 2 hemos hecho l
 
 Preguntas que respondemos con SQL en el notebook 07 y en sql/preguntas_negocio.sql:
 
-1. ¿Hay menos PM10 los días que llueve (1 mm o más) que los días secos?
+1. ¿Hay menos PM10 los días con 1 mm de lluvia o más que los días secos?
 2. ¿Se contamina menos los fines de semana y los festivos que los días laborables?
 3. ¿Qué estaciones pasan más días el límite diario de la OMS (45 µg/m³ en PM10 y 15 µg/m³ en PM2.5) y cuántos?
 4. En Vigo, ¿contaminan más las estaciones de tráfico o las industriales, contando el tipo que tenía cada estación el día de la medición?
 5. ¿Cómo cambia la PM2.5 a lo largo del año con la media de los últimos 7 días, y cuándo fueron los peores episodios?
+
+Las respuestas también están en un dashboard de Databricks SQL, con un gráfico por pregunta (capturas en docs/capturas/dashboard_1.png, dashboard_2.png y dashboard_3.png).
 
 ## Fuentes
 
@@ -97,7 +99,7 @@ etl_trabajoGrupal/
 │   ├── t2_memoria.pdf                     memoria del Trabajo 2
 │   ├── arquitectura.png                   diagrama de la arquitectura
 │   ├── modelo_estrella.png                esquema en estrella y matriz bus
-│   └── capturas/                          grafo del Job, ejecución correcta y DESCRIBE HISTORY
+│   └── capturas/                          grafo del Job, ejecución correcta, DESCRIBE HISTORY y dashboard
 ├── muestras/                              copia de los ficheros por si falla la descarga y cambios de estaciones
 └── prueba_inicial_IA/
     └── pruebaFuenteIA.ipynb               primera prueba de las fuentes
